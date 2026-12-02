@@ -1,6 +1,6 @@
 # 📊 Executive BI Dashboard – Superstore Sales
 
-**🔗 Live app:** `PASTE_YOUR_STREAMLIT_CLOUD_URL_HERE`
+**🔗 Live app:** `https://bi-executive-dashboard-g7hksttsdfhytldnxuadat.streamlit.app/`
 
 An interactive Streamlit + Plotly dashboard for executives to monitor sales, profit and margin across regions, segments, categories and shipping modes.
 
